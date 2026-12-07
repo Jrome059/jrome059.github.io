@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Eirion Fernfreigabe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Eirion Fernfreigabe</h1>
+    <p id="status" role="status"></p>
+    <section id="details"></section>
+    <div id="actions"></div>
+    <section id="result" hidden>
+      <p id="fingerprint"></p>
+      <label for="code">Antwortcode</label>
+      <textarea id="code" rows="6" readonly></textarea>
+      <button id="copy" type="button">Antwortcode kopieren</button>
+    </section>
+  </main>
+</body>
+</html>
